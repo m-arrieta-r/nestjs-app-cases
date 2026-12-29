@@ -1,8 +1,19 @@
 {
-  "name": "nestjs-vertical-slicing",
+  "name": "nestjs-app-cases",
   "version": "0.1.0",
   "private": true,
-  "description": "NestJS template organized by app cases (vertical slicing).",
+  "description": "NestJS template for vertical slice architecture, organized by app cases: one folder per user intent.",
+  "keywords": [
+    "nestjs",
+    "nestjs-template",
+    "app-cases",
+    "vertical-slicing",
+    "vertical-slice-architecture",
+    "screaming-architecture",
+    "clean-architecture",
+    "ddd",
+    "typescript"
+  ],
   "license": "MIT",
   "type": "module",
   "engines": {

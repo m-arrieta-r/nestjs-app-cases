@@ -1,7 +1,16 @@
-# nestjs-vertical-slicing
+# NestJS App Cases: Vertical Slice Architecture for NestJS
 
-NestJS template organized by **app cases**: one folder per user intent, with its controller, rules, tests and
-a short slice card. It brings [backend-skeleton](https://github.com/m-arrieta-r/backend-skeleton) to NestJS 12.
+**App cases** is a concrete way to do vertical slicing: one folder per user intent, so your architecture
+*screams* what the app does.
+
+Each folder holds everything about that intent: its controller, rules, tests and a short slice card. This
+template brings the approach of [backend-skeleton](https://github.com/m-arrieta-r/backend-skeleton) to NestJS 12.
+
+| Term | How it relates to app cases |
+|---|---|
+| **Vertical slicing** | The principle: group code by what it does, not by technical layer. It does not say how big a slice is. |
+| **App case** | The slice, with a fixed size: one entry point that fulfils one user intent, such as `publish-post`. |
+| **Screaming Architecture** | The result: the folder names tell you what the application does. |
 
 ```bash
 npm ci
